@@ -3,7 +3,7 @@
 local ptdewey = {}
 
 ptdewey.stats = {
-    total_repositories = 64,
+    total_repositories = 65,
     total_stargazers = 409,
     commits_current_year = 1042,
     top_languages = {
